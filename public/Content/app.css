@@ -1,0 +1,131 @@
+#CardCase
+{
+    width: 95%;
+    background-color: rgb(201, 180, 149);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-bottom: 5%;
+}
+#CardHolder
+{
+    padding-top: 20px;
+    padding-left: 5.75%;
+    float: left;
+}
+.card-body
+{
+    border: 3px solid black;
+    border-radius: 3%;
+}
+body
+{
+    background-color: rgb(253, 160, 21);
+}
+#InfoCase
+{
+    width: 95%;
+    background-color: rgb(201, 180, 149);
+    border: 3px solid black;
+    height: 350px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-bottom: 5%;
+    padding: 1%
+}
+#ContactBox
+{
+    width: 30%;
+    background-color: rgb(149, 201, 201);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-top: 20px;
+    margin-bottom: 5%;
+    padding: 2.5%;
+    float: left;
+}
+#CommonQCase
+{
+    width: 60%;
+    background-color: rgb(149, 201, 201);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-top: 20px;
+    margin-bottom: 5%;
+    margin-right: 45px;
+    padding: 2.5%;
+    float:right;
+}
+#Socials
+{
+    margin-right:50%;
+
+}
+#CardHolderA
+{
+    padding-top: 30px;
+    padding-left: 18%;
+    float: left;
+}
+#CardHolderA_B
+{
+    padding-top: 30px;
+    padding-right: 18%;
+    float: right;
+}
+#CardCaseA
+{
+    width: 75%;
+    background-color: rgb(201, 180, 149);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 12%;
+    border-radius: 2%;
+    margin-top: 20px;
+    margin-bottom: 5%;
+}
+#titles
+{
+    text-align: center;
+}
+#InfoCaseA
+{
+    width: 95%;
+    background-color: rgb(201, 180, 149);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-bottom: 5%;
+    padding: 1%
+}
+#InfoCaseP
+{
+    width: 95%;
+    background-color: rgb(201, 180, 149);
+    border: 3px solid black;
+    height: 650px;
+    margin-left: 45px;
+    border-radius: 2%;
+    margin-bottom: 5%;
+    padding: 1%
+}
+#InfoCaseA img
+{
+    height: 65%;
+    width: 18%;
+    margin-top: 5.75%;
+    margin-left: 3%;
+    float: left;
+    margin-right: 3%;
+}
+#InfoCaseA h5
+{
+margin: auto;
+margin-top: 5.5%
+}
