@@ -7,12 +7,13 @@
     margin-left: 45px;
     border-radius: 2%;
     margin-bottom: 5%;
+    padding-top: 3%;
 }
 #CardHolder
 {
     padding-top: 20px;
-    padding-left: 5.75%;
     float: left;
+    margin-left: 40%;
 }
 .card-body
 {

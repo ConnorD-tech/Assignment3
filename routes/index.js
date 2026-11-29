@@ -13,20 +13,7 @@ router.get('/home', function(req, res, next) {
   res.render('index', { title: 'Home' }); 
 });
 
-/* GET aboutus page. */
-//When its "/" go to aboutus.ejs
-router.get('/aboutus', function(req, res, next) {
-  res.render('aboutus', { title: 'About Us' }); 
-});
-
-/* GET projects page. */
-//When its "/" go to projects.ejs
-router.get('/projects', function(req, res, next) {
-  res.render('projects', { title: 'Projects' }); 
-});
-
-
-/* GET contactus page. */
+/* GET list page. */
 //When its "/" go to contactus.ejs
 router.get('/Cars', function(req, res, next) {
   res.render('list', { title: 'Cars' }); 

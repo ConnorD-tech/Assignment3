@@ -8,33 +8,33 @@
             <h1><%= title %></h1>
             <form class="form" method="post">
                 <div class="form-group">
-                    <label for="nameTextField">Car Title</label>
-                    <input type="text" class="form-control" id="nameTextField"
-                    placeholder="Enter the car title"
-                    name="name"
-                    value="<%= Car.name %>"
+                    <label for="makeTextField">Car Title</label>
+                    <input type="text" class="form-control" id="makeTextField"
+                    placeholder="Enter the car's make"
+                    name="make"
+                    value="<%= Car.make %>"
                     required>
                 </div>
                 <br>
                 <div class="form-group">
-                    <label for="authorTextField">Author</label>
-                    <input type="text" class="form-control" id="authorTextField"
-                    placeholder="Enter the author name"
-                    name="author" value="<%= Car.author %>" required>
+                    <label for="modelTextField">Model</label>
+                    <input type="text" class="form-control" id="modelTextField"
+                    placeholder="Enter the model"
+                    name="model" value="<%= Car.model %>" required>
                 </div>
                 <br>
                 <div class="form-group">
-                    <label for="publishedTextField">Year</label>
-                    <input type="text" class="form-control" id="publishedTextField"
-                    placeholder="Enter the year of publication"
-                    name="published" value="<%= Car.published %>" required>
+                    <label for="yearTextField">Year</label>
+                    <input type="text" class="form-control" id="yearTextField"
+                    placeholder="Enter the year of production"
+                    name="year" value="<%= Car.year %>" required>
                 </div>
                 <br>
                 <div class="form-group">
-                    <label for="descriptionTextField">Description</label>
-                    <textarea type="text" class="form-control" id="descriptionTextField"
-                    placeholder="Enter the description"
-                    name="description" required><%= Car.description %></textarea>
+                    <label for="specsTextField">Specs</label>
+                    <textarea type="text" class="form-control" id="specsTextField"
+                    placeholder="Enter the specs of your choice"
+                    name="specs" required><%= Car.specs %></textarea>
                 </div>
                 <br>
                 <div class="form-group">

@@ -1,9 +1,9 @@
 let mongoose = require('mongoose');
 let carModel = mongoose.Schema({
-    name: String,
-    author: String,
-    published: String,
-    description: String,
+    make: String,
+    model: String,
+    year: String,
+    specs: String,
     price: Number
 },
 {

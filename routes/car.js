@@ -41,10 +41,10 @@ router.get('/add', async (req, res, next) => {
 router.post('/add', async (req, res, next) => {
     try {
         let newCar = Car({
-            "name": req.body.name,
-            "author": req.body.author,
-            "published": req.body.published,
-            "description": req.body.description,
+            "make": req.body.make,
+            "model": req.body.model,
+            "year": req.body.year,
+            "specs": req.body.specs,
             "price": req.body.price
         })
         Car.create(newCar).then(() => {
@@ -70,7 +70,7 @@ router.get('/edit/:id', async (req, res, next) => {
         const id = req.params.id;
         const carToEdit = await Car.findById(id);
         res.render('Cars/edit', {
-            title: 'Edit Cark',
+            title: 'Edit Car',
             Car: carToEdit
         })
     }
