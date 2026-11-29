@@ -84,10 +84,10 @@ router.post('/edit/:id', async (req, res, next) => {
     let id = req.params.id;
     let updatedCar = Car({
         "_id": id,
-        "name": req.body.name,
-        "author": req.body.author,
-        "published": req.body.published,
-        "description": req.body.description,
+        "make": req.body.make,
+        "model": req.body.model,
+        "year": req.body.year,
+        "specs": req.body.specs,
         "price": req.body.price
     })
     Car.findByIdAndUpdate(id, updatedCar).then(() => {
